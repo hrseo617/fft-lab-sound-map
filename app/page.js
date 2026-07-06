@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Home(){return <><header><h1>실험실 FFT 스펙트럼 수집 앱</h1><p>중앙 스피커 음향 실험 · 위치별 주파수 스펙트럼 수집 · 실시간 히트맵</p></header><main><section className="card"><h2>접속 화면 선택</h2><div className="btns"><Link className="button" href="/student">학생 입력 화면</Link><Link className="button secondary" href="/teacher">교사용 대시보드</Link></div><p className="small">학생은 /student에서 FFT 캡처와 대표값을 제출하고, 교사는 /teacher에서 실시간 히트맵을 확인합니다.</p></section></main></>}
